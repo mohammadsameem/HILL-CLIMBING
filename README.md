@@ -114,6 +114,8 @@ def simple_hill_climbing():
             best = new_solution
             best_score = score
 
+
+simple_hill_climbing()
 ```
 
 
