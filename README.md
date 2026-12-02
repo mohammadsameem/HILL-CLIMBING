@@ -1,5 +1,5 @@
 <h1>ExpNo 5 : Implement Simple Hill Climbing Algorithm</h1> 
-<h3>Name: Mohamed Sameem </h3>
+<h3>Name:  Mohamed Sameem   </h3>
 <h3>Register Number: 212225040242 </h3>
 <H3>Aim:</H3>
 <p>Implement Simple Hill Climbing Algorithm and Generate a String by Mutating a Single Character at each iteration </p>
@@ -42,20 +42,85 @@ Feedback is provided in terms of heuristic function
 <h2>Sample Input and Output</h2>
 <h2>Sample String:</h2> Hill Climbing Search
 <h2>Output:</h2>
-Score: 555  Solution :  FjO@69'cK-7#r4bTR8ub<br>
-Score: 528  Solution :  FjO@69'cK-7#r4bTRSub<br>
-Score: 528  Solution :  FjO@69'cK-7#r4bTRSub<br>
-Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
-Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
-Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
-Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
-Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
-Score: 470  Solution :  FjOs69'cK-7#r4bTRhub<br>
+Score: 764 Solution: u\.\(gL\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 764 Solution: u\.\(gL\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 764 Solution: u\.\(gL\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 764 Solution: u\.\(gL\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 725 Solution: u\.\(g\%\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 725 Solution: u\.\(g\%\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 700 Solution: \\\.\(g\%\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 633 Solution: \\\.kg\%\:Y\=\-8\:1Yx\)to\|Y\(<br>
+Score: 633 Solution: \\\.kg\%\:Y\=\-8\:1Yx\)to\|Y\(<br>
 ....................................................<br>
 ..................................................<br>
 ................................................<br>
-Score: 1  Solution :  Hill!Climbing Search<br>
-Score: 1  Solution :  Hill!Climbing Search<br>
-Score: 1  Solution :  Hill!Climbing Search<br>
-Score: 1  Solution :  Hill!Climbing Search<br>
-Score: 0  Solution :  Hill Climbing Search<br>
+Score: 1 Solution: Hill\!Climbing Search<br>
+Score: 1 Solution: Hill\!Climbing Search<br>
+Score: 1 Solution: Hill\!Climbing Search<br>
+Score: 1 Solution: Hill\!Climbing Search<br>
+Score: 0 Solution: Hill Climbing Search<br>
+
+## PROGRAM:
+```
+import random
+import string
+
+
+def generate_random_solution(answer):
+    length = len(answer)
+    return [random.choice(string.printable) for _ in range(length)]
+
+
+def evaluate(solution, answer):
+    target = list(answer)
+    diff = 0
+
+    for i in range(len(target)):
+        s = solution[i]
+        t = target[i]
+
+        # Calculate the ASCII difference between characters
+        diff += abs(ord(s) - ord(t))
+
+    return diff
+
+
+def mutate_solution(solution):
+    index = random.randint(0, len(solution) - 1)
+    solution[index] = random.choice(string.printable)
+    return solution
+
+
+def simple_hill_climbing():
+    answer = "Hill Climbing Search"
+
+    # Generate initial random solution
+    best = generate_random_solution(answer)
+    best_score = evaluate(best, answer)
+
+    while True:
+        print("Score:", best_score, "Solution:", "".join(best))
+
+        # Stop when the solution matches the answer
+        if best_score == 0:
+            break
+
+        # Create a new solution by changing one character
+        new_solution = mutate_solution(list(best))
+        score = evaluate(new_solution, answer)
+
+
+        if score < best_score:
+            best = new_solution
+            best_score = score
+
+```
+
+
+## OUTPUT:
+<img width="541" height="578" alt="Output 1" src="output_1.png" /><BR><BR>
+
+<img width="517" height="458" alt="Output 2" src="output_2.png" />
+
+## RESULT:
+Thus the Implementation of Simple Hill Climbing Algorithm is implemented successfully
