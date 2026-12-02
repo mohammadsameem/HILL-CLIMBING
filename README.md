@@ -1,6 +1,6 @@
 <h1>ExpNo 5 : Implement Simple Hill Climbing Algorithm</h1> 
-<h3>Name:             </h3>
-<h3>Register Number:             </h3>
+<h3>Name: Mohamed Sameem </h3>
+<h3>Register Number: 212225040242 </h3>
 <H3>Aim:</H3>
 <p>Implement Simple Hill Climbing Algorithm and Generate a String by Mutating a Single Character at each iteration </p>
 <h2> Theory: </h2>
@@ -40,22 +40,22 @@ Feedback is provided in terms of heuristic function
 
 <hr>
 <h2>Sample Input and Output</h2>
-<h2>Sample String:</h2> Artificial Intelligence
+<h2>Sample String:</h2> Hill Climbing Search
 <h2>Output:</h2>
-Score: 643  Solution :  8RzF:oG ]%;CPORRMe!zGvk<br>
-Score: 609  Solution :  8RzF:oG ]%;CPqRRMe!zGvk<br>
-Score: 604  Solution :  8RzF:oG ]%;CPqRRMe!zGqk<br>
-Score: 594  Solution :  8RzF:oG ]%;CPqRRWe!zGqk<br>
-Score: 551  Solution :  8RzF:oGK]%;CPqRRWe!zGqk<br>
-Score: 551  Solution :  8RzF:oGK]%;CPqRRWe!zGqk<br>
-Score: 551  Solution :  8RzF:oGK]%;CPqRRWe!zGqk<br>
-Score: 551  Solution :  8RzF:oGK]%;CPqRRWe!zGqk<br>
-Score: 551  Solution :  8RzF:oGK]%;CPqRRWe!zGqk<br>
+Score: 555  Solution :  FjO@69'cK-7#r4bTR8ub<br>
+Score: 528  Solution :  FjO@69'cK-7#r4bTRSub<br>
+Score: 528  Solution :  FjO@69'cK-7#r4bTRSub<br>
+Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
+Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
+Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
+Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
+Score: 491  Solution :  FjOs69'cK-7#r4bTRSub<br>
+Score: 470  Solution :  FjOs69'cK-7#r4bTRhub<br>
 ....................................................<br>
 ..................................................<br>
 ................................................<br>
-Score: 1  Solution :  Artificial Intelligencf<br>
-Score: 1  Solution :  Artificial Intelligencf<br>
-Score: 1  Solution :  Artificial Intelligencf<br>
-Score: 1  Solution :  Artificial Intelligencf<br>
-Score: 0  Solution :  Artificial Intelligence<br>
+Score: 1  Solution :  Hill!Climbing Search<br>
+Score: 1  Solution :  Hill!Climbing Search<br>
+Score: 1  Solution :  Hill!Climbing Search<br>
+Score: 1  Solution :  Hill!Climbing Search<br>
+Score: 0  Solution :  Hill Climbing Search<br>
